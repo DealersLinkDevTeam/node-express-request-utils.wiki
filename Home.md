@@ -8,7 +8,7 @@ It can be used with any framework that creates and uses HTTPRequest objects.
 <a name="installation"></a>
 
 ```shell
-npm install @dealerslink/request-utils
+npm install @dealerslink/node-express-request-utils
 ```
 
 # [Usage](#usage)
